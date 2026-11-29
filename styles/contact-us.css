@@ -2049,7 +2049,7 @@ textarea.w-input, textarea.w-select {
 :root {
   --body-font: #5d6066;
   --heading-main-color: #111;
-  --pale-yellow: #FFBB5C;
+  --pale-yellow: #ffbb5c;
   --transparent: transparent;
   --white: white;
   --light-white: #ffffffb3;
@@ -3962,7 +3962,7 @@ blockquote {
 }
 
 .margin-top-zero.color-yellow {
-  color: #FFBB5C;
+  color: #ffbb5c;
 }
 
 .margin-top-zero.blog-news-text-heading {
@@ -4955,7 +4955,7 @@ blockquote {
 }
 
 .accodian-arrow-line {
-  border: 1px solid #FFBB5C;
+  border: 1px solid #ffbb5c;
   border-radius: 100%;
   flex-direction: column;
   flex: none;
@@ -5303,7 +5303,7 @@ blockquote {
 }
 
 .home-three-project-img-block {
-  color: #FFBB5C;
+  color: #ffbb5c;
   text-transform: uppercase;
   flex: 1;
   justify-content: center;
@@ -5331,7 +5331,7 @@ blockquote {
 }
 
 .home-three-key-circle {
-  background-color: #FFBB5C;
+  background-color: #ffbb5c;
   border-radius: 100%;
   width: 12px;
   height: 12px;
@@ -5379,7 +5379,7 @@ blockquote {
 }
 
 .number-img-bg-inner {
-  color: #FFBB5C;
+  color: #ffbb5c;
   background-image: url("https://cdn.prod.website-files.com/6514fcb62305724bd718a07d/65268966afe073529a480cdb_Number-Circle.webp");
   background-position: 50%;
   background-repeat: no-repeat;
@@ -5641,7 +5641,7 @@ blockquote {
 }
 
 .about-two-counter-heading {
-  color: #FFBB5C;
+  color: #ffbb5c;
   margin-bottom: 20px;
   font-family: Open Sans, sans-serif;
   font-size: 2.5rem;
@@ -5994,7 +5994,7 @@ blockquote {
 }
 
 .about-testimonial-left-arrow {
-  background-color: #FFBB5C;
+  background-color: #ffbb5c;
   border-radius: 100%;
   flex-direction: column;
   justify-content: center;
@@ -6028,7 +6028,7 @@ blockquote {
 }
 
 .about-testimonial-right-arrow {
-  background-color: #FFBB5C;
+  background-color: #ffbb5c;
   border-radius: 100%;
   flex-direction: column;
   justify-content: center;
@@ -6266,7 +6266,7 @@ blockquote {
 .about-one-mission-flex-block:hover {
   background-color: #fff;
   border-color: #fff;
-  box-shadow: 14px 14px 0 -1px #FFBB5C;
+  box-shadow: 14px 14px 0 -1px #ffbb5c;
 }
 
 .about-one-values-left {
@@ -6404,7 +6404,7 @@ blockquote {
 }
 
 .oil-text {
-  color: #FFBB5C;
+  color: #ffbb5c;
 }
 
 .learn-more-paragraph-block {
@@ -6483,7 +6483,7 @@ blockquote {
 }
 
 .color-yellow {
-  color: #FFBB5C;
+  color: #ffbb5c;
 }
 
 .service-one-counter-text {
@@ -6702,7 +6702,7 @@ blockquote {
 }
 
 .energy-landscape-img-two:hover {
-  box-shadow: -14px 14px 0 -1px #FFBB5C;
+  box-shadow: -14px 14px 0 -1px #ffbb5c;
 }
 
 .service-one-together-one {
@@ -7113,7 +7113,7 @@ blockquote {
   transition: transform .2s; */
       display: inline-block;
     padding: 12px 30px;
-    background-color: #FFBB5C;
+    background-color: #ffbb5c;
     color: #111;
     text-decoration: none;
     font-weight: 600;
@@ -7681,7 +7681,7 @@ blockquote {
 }
 
 .overflow-none.border-radius-twenty.award-hero-image-one:hover {
-  box-shadow: 14px 14px 0 -1px #FFBB5C;
+  box-shadow: 14px 14px 0 -1px #ffbb5c;
 }
 
 .overflow-none.award-hero-heading-wrap {
@@ -7724,7 +7724,7 @@ blockquote {
   grid-column-gap: 15px;
   grid-row-gap: 15px;
   color: #000;
-  background-color: #FFBB5C;
+  background-color: #ffbb5c;
   border-radius: 50px;
   padding: 5px 25px;
 }
@@ -7918,7 +7918,7 @@ blockquote {
 
 .book-form-submit-btn {
   color: #111;
-  background-color: #FFBB5C;
+  background-color: #ffbb5c;
   width: 100%;
   max-width: 390px;
   padding: 19px 34px;
@@ -8169,7 +8169,7 @@ blockquote {
 
 .popular-casses-link {
   grid-column-gap: 8px;
-  color: #FFBB5C;
+  color: #ffbb5c;
   align-items: center;
   font-size: .875rem;
   font-weight: 600;
@@ -8366,7 +8366,7 @@ blockquote {
 }
 
 .experties-details-image-block:hover {
-  box-shadow: -15px -14px 0 -1px #FFBB5C;
+  box-shadow: -15px -14px 0 -1px #ffbb5c;
 }
 
 .experties-details-heading {
@@ -8442,7 +8442,7 @@ blockquote {
 }
 
 .management-background-overlay {
-  background-color: #FFBB5C;
+  background-color: #ffbb5c;
   position: absolute;
   inset: 0%;
 }
@@ -8677,7 +8677,7 @@ blockquote {
 .accordion-item-trigger {
   grid-column-gap: 30px;
   cursor: pointer;
-  background-color: #FFBB5C;
+  background-color: #ffbb5c;
   border-bottom: 1px solid #000;
   align-items: center;
   padding: 30px;
@@ -8944,7 +8944,7 @@ blockquote {
 
 .overlay-hover {
   z-index: 1;
-  background-color: #FFBB5C;
+  background-color: #ffbb5c;
   position: absolute;
   inset: 0%;
   transform: translate(-100%);
@@ -9828,7 +9828,7 @@ blockquote {
 }
 
 .style-guide-icon-wrap {
-  background-color: #FFBB5C;
+  background-color: #ffbb5c;
   border-radius: 15px;
   justify-content: center;
   align-items: center;
@@ -9849,7 +9849,7 @@ blockquote {
 }
 
 .style-color-wrapper.secondary-color-one {
-  background-color: #FFBB5C;
+  background-color: #ffbb5c;
 }
 
 .style-color-wrapper.color-type-one {
@@ -10365,7 +10365,7 @@ blockquote {
   color: #484848;
   letter-spacing: -.03125rem;
   background-color: #3330;
-  border-left: 3px solid #FFBB5C;
+  border-left: 3px solid #ffbb5c;
   padding-top: 25px;
   padding-bottom: 25px;
   font-size: 1.375rem;
@@ -10511,7 +10511,7 @@ blockquote {
 }
 
 .outline-main-cirlce {
-  border: 6px solid #FFBB5C;
+  border: 6px solid #ffbb5c;
   border-radius: 100%;
   width: 157px;
   min-width: 157px;
@@ -11007,7 +11007,7 @@ blockquote {
 
 .work-pogress-yellow-line {
   z-index: 1;
-  border-bottom: 1px dashed #FFBB5C;
+  border-bottom: 1px dashed #ffbb5c;
   width: 0%;
   position: absolute;
   top: 50%;
@@ -11061,7 +11061,7 @@ blockquote {
 }
 
 .about-three-mission-card-heading-line {
-  background-color: #FFBB5C;
+  background-color: #ffbb5c;
   width: 32px;
   height: 1px;
 }
@@ -11200,7 +11200,7 @@ blockquote {
 
 .product-card-overlay {
   z-index: -1;
-  background-color: #FFBB5C;
+  background-color: #ffbb5c;
   align-items: flex-end;
   position: absolute;
   inset: 0%;
@@ -11297,7 +11297,7 @@ blockquote {
 }
 
 .contact-three-contain-box {
-  border-left: 10px solid #FFBB5C;
+  border-left: 10px solid #ffbb5c;
   margin-top: 76px;
   padding-left: 30px;
 }
@@ -13597,7 +13597,7 @@ blockquote {
   }
 
   .about-one-mission-flex-block:hover {
-    box-shadow: 11px 11px 0 -1px #FFBB5C;
+    box-shadow: 11px 11px 0 -1px #ffbb5c;
   }
 
   .about-one-values-section {
@@ -13606,7 +13606,7 @@ blockquote {
   }
 
   .about-one-values-left-img:hover {
-    box-shadow: -10px 11px 0 -1px #FFBB5C;
+    box-shadow: -10px 11px 0 -1px #ffbb5c;
   }
 
   .about-one-values-block {
@@ -15258,7 +15258,7 @@ blockquote {
   }
 
   .about-one-values-left-img:hover {
-    box-shadow: -8px 9px 0 -1px #FFBB5C;
+    box-shadow: -8px 9px 0 -1px #ffbb5c;
   }
 
   .about-one-our-values-flex {
@@ -16381,13 +16381,13 @@ blockquote {
     font-size: 24px;
     font-weight: 400;
     margin: 10px 0 30px;
-    color: #FFBB5C; 
+    color: #ffbb5c; 
 }
 
 .footer-cta-btn {
     display: inline-block;
     padding: 12px 30px;
-    background-color: #FFBB5C;
+    background-color: #ffbb5c;
     color: #111;
     text-decoration: none;
     font-weight: 600;
@@ -16411,7 +16411,7 @@ blockquote {
 .footer-link-col h4 {
     font-size: 18px;
     margin-bottom: 20px;
-    color: #FFBB5C;
+    color: #ffbb5c;
 }
 
 .footer-link-col a, .footer-link-col p {
@@ -16436,7 +16436,7 @@ blockquote {
 .social-link {
     width: 35px;
     height: 35px;
-    border: 1px solid #FFBB5C;
+    border: 1px solid #ffbb5c;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -16448,7 +16448,7 @@ blockquote {
 }
 
 .social-link:hover {
-    background-color: #FFBB5C;
+    background-color: #ffbb5c;
     color: #111;
 }
 
@@ -16563,7 +16563,7 @@ blockquote {
         display: block;
         margin: 20px auto; 
         padding: 15px;
-        background-color: #FFBB5C; 
+        background-color: #ffbb5c; 
         color: #000;
         text-align: center;
         text-decoration: none;
