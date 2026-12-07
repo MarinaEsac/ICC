@@ -5652,7 +5652,7 @@ blockquote {
 .about-two-counter-paragraph {
   color: var(--heading-main-color);
   font-size: .875rem;
-  line-height: 1.2rem;
+  line-height: 1rem;
 }
 
 .about-two-mission-section {
@@ -16607,11 +16607,7 @@ blockquote {
     padding: 20px 0;
 }
 
-.logo-track {
-    display: flex;
-    width: calc(250px * 12); 
-    animation: scroll 30s linear infinite;
-}
+
 
 @keyframes scroll {
     0% { transform: translateX(0); }
@@ -16639,15 +16635,10 @@ blockquote {
     transform: scale(1.1);
 }
 
-.logo-slider:hover .logo-track {
+/* .logo-slider:hover .logo-track {
     animation-play-state: paused;
-}
+} */
 
-.logo-track {
-    display: flex;
-    width: calc(120px * 64); 
-    animation: scroll-infinite 30s linear infinite;
-}
 
 .client-logo {
     width: 120px; 
@@ -16680,11 +16671,6 @@ blockquote {
     position: relative;
 }
 
-.logo-track {
-    display: flex;
-    width: max-content; 
-    animation: scroll-loop 35s linear infinite;
-}
 
 .client-logo {
     width: 120px; 
@@ -16714,9 +16700,9 @@ blockquote {
     }
 }
 
-.logo-slider:hover .logo-track {
+/* .logo-slider:hover .logo-track {
     animation-play-state: paused;
-}
+} */
 
 
 
@@ -16733,11 +16719,6 @@ blockquote {
     padding: 30px 0;
 }
 
-.logo-track {
-    display: flex;
-    width: max-content; 
-    animation: scroll-loop 40s linear infinite;
-}
 
 .supplier-logo {
     width: 220px; 
@@ -16749,8 +16730,8 @@ blockquote {
 }
 
 .supplier-logo img {
-    max-width: 180px; 
-    max-height: 100px; 
+    max-width: 80px; 
+    max-height: 80px; 
     height: auto;
     transition: 0.3s ease-in-out;
 }
@@ -16768,16 +16749,20 @@ blockquote {
     }
 }
 
-.logo-slider:hover .logo-track {
+/* .logo-slider:hover .logo-track {
     animation-play-state: paused;
-}
+} */
 
 .logo-track {
     display: flex;
     width: max-content;
-    animation: scroll-loop 40s linear infinite;
+   margin-left: 200px;
 }
-
+.logo-swap {
+    display: flex;
+    width: max-content;
+    animation: scroll-loop 70s linear infinite;
+}
 .supplier-logo, .client-logo {
     width: 180px; 
     flex-shrink: 0;
@@ -16788,7 +16773,7 @@ blockquote {
 }
 
 .supplier-logo img, .client-logo img {
-    max-width: 140px; 
+    max-width: 128px; 
     height: auto;
 }
 
