@@ -16811,8 +16811,8 @@ blockquote {
 
 .about-us-side-label {
     position: absolute;
-    left: 5.4%;
-    top: 24.6%;
+    left: 11.8%;
+    top: 23.6%;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -16822,8 +16822,8 @@ blockquote {
 
 .about-us-side-text {
     font-size: 16px;
-    font-weight: 600;
-    letter-spacing: 10px;
+    font-weight: 700;
+    letter-spacing: 16px;
     color: #AAB8C7;
     writing-mode: vertical-rl;
     transform: rotate(180deg);
@@ -16831,7 +16831,7 @@ blockquote {
 }
 
 .about-us-side-line {
-    width: 1.2px;
-    height: 220px;
+    width: 1.4px;
+    height: 240px;
     background: #c0ccdb;
 }
