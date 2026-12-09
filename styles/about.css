@@ -16736,9 +16736,9 @@ blockquote {
     transition: 0.3s ease-in-out;
 }
 
-.supplier-logo img:hover {
+/* .supplier-logo img:hover {
     transform: scale(1.1);
-}
+} */
 
 @keyframes scroll-loop {
     0% {
@@ -16834,4 +16834,12 @@ blockquote {
     width: 1.4px;
     height: 240px;
     background: #c0ccdb;
+}
+/* Coloray & Energy only */
+.supplier-logo.logo-size img {
+    width: 450px !important;
+    height: 380px !important;
+    max-width: none !important;
+    object-fit: contain;
+    transform: scale(1.9);
 }
